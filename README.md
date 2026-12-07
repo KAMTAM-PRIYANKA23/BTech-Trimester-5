@@ -27,7 +27,7 @@ A unified workspace for academic learning, practical implementation, technical e
 | **Academic Year** | 2026–2027 |
 | **Academic Term** | Trimester 5 |
 | **Repository** | `BTech-Trimester-5` |
-| **Maintained by** | Kamtam Priyanka |
+
 
 ---
 
