@@ -1,0 +1,8 @@
+model: yolov8n.pt
+format: onnx
+imgsz: 640
+opset: 17
+dynamic: true
+simplify: false
+batch: 1
+device: cpu
