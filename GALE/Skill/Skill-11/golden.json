@@ -1,0 +1,52 @@
+[
+    {
+        "id": "Q1",
+        "question": "Which data structure follows LIFO (last in, first out) order?",
+        "expected": ["stack"]
+    },
+    {
+        "id": "Q2",
+        "question": "Which data structure follows FIFO order?",
+        "expected": ["queue"]
+    },
+    {
+        "id": "Q3",
+        "question": "Which search algorithm halves a sorted array at every step?",
+        "expected": ["binary search"]
+    },
+    {
+        "id": "Q4",
+        "question": "Which graph traversal algorithm uses a queue?",
+        "expected": ["BFS", "breadth first search", "breadth-first search"]
+    },
+    {
+        "id": "Q5",
+        "question": "What is a function that calls itself called?",
+        "expected": ["recursive", "recursion"]
+    },
+    {
+        "id": "Q6",
+        "question": "What is the time complexity of linear search?",
+        "expected": ["O(n)", "linear"]
+    },
+    {
+        "id": "Q7",
+        "question": "Which data structure contains nodes connected using pointers?",
+        "expected": ["linked list"]
+    },
+    {
+        "id": "Q8",
+        "question": "Which graph traversal algorithm uses a stack?",
+        "expected": ["DFS", "depth first search", "depth-first search"]
+    },
+    {
+        "id": "Q9",
+        "question": "Which data structure stores key-value pairs using a hash function?",
+        "expected": ["hash table", "hash map", "dictionary"]
+    },
+    {
+        "id": "Q10",
+        "question": "Which sorting algorithm repeatedly swaps adjacent elements?",
+        "expected": ["bubble sort"]
+    }
+]
