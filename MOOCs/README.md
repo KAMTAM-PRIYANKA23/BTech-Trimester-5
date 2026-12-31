@@ -9,6 +9,7 @@ This section documents my learning through Massive Open Online Courses (MOOCs) a
 | DLAC | Deep Learning and Accelerated Computing | [Explore](../DLAC/MOOCs/) |
 | CDIS | Cloud Computing and DevOps | [Explore](../CDIS/MOOCs/) |
 | GALE | Generative AI | [Explore](../GALE/MOOCs/) |
+| CNNP | Computer Networks & Network Programming  | [Explore](https://github.com/KAMTAM-PRIYANKA23/BTech-Trimester-5/tree/main/CNNP/MOOCs). |
 
 ## Learning Objectives
 
